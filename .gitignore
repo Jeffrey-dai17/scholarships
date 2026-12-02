@@ -1,0 +1,5 @@
+node_modules/
+dist/
+server/data/db.json
+Jeffrey_Dai_Software_Resume.pdf
+.DS_Store
